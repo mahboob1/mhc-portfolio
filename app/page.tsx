@@ -1,7 +1,7 @@
 // app/page.tsx
 import React from "react";
 
-export default function Home(): JSX.Element {
+export default function Home() {
   return (
     <main className="min-h-screen bg-white text-gray-900 px-6 py-16">
       <div className="max-w-4xl mx-auto space-y-16">
@@ -10,7 +10,7 @@ export default function Home(): JSX.Element {
         <section className="space-y-4">
           <h1 className="text-4xl font-bold">Mahboob H. Chowdhury</h1>
           <h2 className="text-xl text-gray-700">
-            Senior Software Engineer · AI Systems & Backend Engineering
+            Lead Software Engineer · AI Systems & Backend Engineering
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl">
             I design and deploy production-ready backend and AI-driven systems,
